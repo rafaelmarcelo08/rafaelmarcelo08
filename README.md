@@ -7,8 +7,6 @@ Desenvolvedor **full stack** em Goiânia. Trabalho com **Angular**, **NestJS**, 
 [![E-mail](https://img.shields.io/badge/E--mail-1e1e2f?style=for-the-badge&logo=gmail&logoColor=50fa7b)](mailto:rafael.2018.ads@gmail.com)
 [![dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/rafaelmarcelo08)
 
-![Netlify Status](https://api.netlify.com/api/v1/badges/94f8a470-f5dc-4d97-bf4a-2c69e20bec2f/deploy-status)
-
 ---
 
 <p align="center">
@@ -33,7 +31,7 @@ Formado em Análise e Desenvolvimento de Sistemas pela PUC Goiás. Busco interfa
 ## Visitas no perfil
 
 <p align="center">
-  <img src="https://profile-counter.glitch.me/rafaelmarcelo08/count.svg" alt="Contador de visitas" />
+  <img src="https://komarev.com/ghpvc/?username=rafaelmarcelo08&label=Visitas&color=50fa7b&style=for-the-badge" alt="Visitas no perfil" />
 </p>
 
 <p align="center">
