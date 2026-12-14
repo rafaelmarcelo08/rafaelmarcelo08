@@ -1,69 +1,41 @@
-## Olá eu sou o Rafael Marcelo 🚀 <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px">
-#### Eu sou desenvolvedor fullstack júnior em ReactJS, React Native, Angular, NodeJS, Java e JavaScript.
+## Olá, eu sou o Rafael Marcelo
 
-<div>
-  <a href="https://rafaelmarcelo08.netlify.app/" target="_blank">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rafaelmarcelo08&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelmarcelo08&layout=compact&langs_count=7&theme=dracula" />
-  </a>
-</div>
+Desenvolvedor **full stack** em Goiânia. Trabalho com **Angular**, **NestJS**, **Java**, **Spring Boot** e **PostgreSQL**. Atuo como **PJ** pela **RocketDev**, minha empresa.
 
-##
-Apaixonado por tecnologia, educação e por mudar a vida das pessoas através da programação.
-##
+[![Portfólio](https://img.shields.io/badge/Portfólio-1e1e2f?style=for-the-badge&logo=netlify&logoColor=50fa7b)](https://rafaelmarcelo08.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelmarcelo08)
+[![E-mail](https://img.shields.io/badge/E--mail-1e1e2f?style=for-the-badge&logo=gmail&logoColor=50fa7b)](mailto:rafael.2018.ads@gmail.com)
+[![dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/rafaelmarcelo08)
 
-## Tecnologias que uso no meu dia
+![Netlify Status](https://api.netlify.com/api/v1/badges/94f8a470-f5dc-4d97-bf4a-2c69e20bec2f/deploy-status)
+
+---
 
 <p align="center">
-  <img height="40" src="https://icongr.am/devicon/javascript-original.svg?size=148&color=currentColor" alt="javascript" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/typescript-original.svg?size=148&color=currentColor" alt="typescript" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/react-original.svg?size=148&color=currentColor" alt="reactJs" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/angularjs-original.svg?size=148&color=currentColor" alt="angular" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/html5-original.svg?size=148&color=currentColor" alt="html" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/css3-original.svg?size=148&color=currentColor" alt="css3" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/nodejs-original.svg?size=148&color=currentColor" alt="nodeJS" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/java-original.svg?size=148&color=currentColor" alt="java" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/postgresql-original.svg?size=148&color=currentColor" alt="postgres">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" src="https://icongr.am/devicon/git-original.svg?size=148&color=currentColor" alt="git">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://rafaelmarcelo08.netlify.app/">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafaelmarcelo08&show_icons=true&include_all_commits=true&count_private=true&title_color=50fa7b&icon_color=50fa7b&text_color=f8f8f2&bg_color=1e1e2f&border_color=2a2a3c&hide_border=false" alt="GitHub stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelmarcelo08&layout=compact&langs_count=7&title_color=50fa7b&text_color=f8f8f2&bg_color=1e1e2f&border_color=2a2a3c" alt="Linguagens mais usadas" />
+  </a>
 </p>
 
+Formado em Análise e Desenvolvimento de Sistemas pela PUC Goiás. Busco interfaces claras, sistemas que aguentam crescimento e entrega com evidência.
 
-## Contato:iphone:
-<div style="display: inline_block">
-  
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelmarcelo08)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/rafaelmarcelo08)
-  
-</div>
+## Tecnologias
 
-##
-
-<div>
- <p>
-   <strong>Logo a baixo tem o meu portfólio:</strong>
- </p>
-
- ### [Rafael Marcelo](https://rafaelmarcelo08.netlify.app/)
-
- ![Netlify Status](https://api.netlify.com/api/v1/badges/94f8a470-f5dc-4d97-bf4a-2c69e20bec2f/deploy-status)
-</div>
-
-## Total de Visitas no perfil :detective: <br>
-<p align="center"> 
-   <img alingn="center" src="https://profile-counter.glitch.me/rafaelmarcelo08/count.svg" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,nestjs,spring,java,ts,js,html,css,nodejs,postgres,docker,git" alt="Angular, NestJS, Spring, Java, TypeScript, JavaScript, HTML, CSS, Node.js, PostgreSQL, Docker, Git" />
 </p>
 
-##
+## Portfólio
 
-![Snake animation](https://github.com/rafaelmarcelo08/rafaelmarcelo08/blob/output/github-contribution-grid-snake.svg)
+**[rafaelmarcelo08.netlify.app](https://rafaelmarcelo08.netlify.app/)**
+
+## Visitas no perfil
+
+<p align="center">
+  <img src="https://profile-counter.glitch.me/rafaelmarcelo08/count.svg" alt="Contador de visitas" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rafaelmarcelo08/rafaelmarcelo08/output/github-contribution-grid-snake.svg" alt="Snake das contribuições" />
+</p>
